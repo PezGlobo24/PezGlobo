@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cajas Sorpresa - PezGlobo</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #fff;
+      font-family: 'Poppins', sans-serif;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header img {
+      width: 150px;
+      height: auto;
+      margin-bottom: 1rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-family: 'Fredoka One', cursive;
+      color: #0077b6;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00b4d8;
+      transform: scale(1.05);
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'Fredoka One', cursive;
+      color: #0077b6;
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    p.descripcion {
+      text-align: center;
+      color: #444;
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 0 2rem;
+      max-width: 1100px;
+      margin: 0 auto 3rem auto;
+    }
+
+    .galeria-item {
+      text-align: center;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      object-fit: cover;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.03);
+    }
+
+    .galeria p {
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: #555;
+    }
+
+    a.boton-volver {
+      display: block;
+      width: fit-content;
+      margin: 2rem auto;
+      background-color: #00bfa6;
+      color: white;
+      text-decoration: none;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    a.boton-volver:hover {
+      background-color: #009e8a;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 2rem;
+      border-top: 1px solid #eee;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="C:\Users\Andrei\OneDrive\Imágenes\GLOBOS\LOGO.png" alt="Logo PezGlobo" width="300" height="250">
+
+    <nav>
+      <a href="nueva.html">GLOBOS PERSONALIZADOS</a>
+      <a href="tatuajes.html">TATUAJES TEMPORALES</a>
+      <a href="CAJAS.html">CAJAS SORPRESA</a>
+    </nav>
+  </header>
+
+  <h1>Cajas Sorpresa</h1>
+  <p class="descripcion">
+    🎁 Dale un toque especial a tus celebraciones con nuestras Cajas Sorpresa PezGlobo.  
+    Hechas con amor, llenas de detalles y personalizables para cada ocasión.
+  </p>
+
+  <div class="galeria">
+    <div class="galeria-item">
+      <img src="imagenes/caja1.jpg" alt="Caja 1">
+      <p>Caja Sorpresa Cumpleaños</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/caja2.jpg" alt="Caja 2">
+      <p>Caja Amor y Globos</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/caja3.jpg" alt="Caja 3">
+      <p>Caja Sorpresa Amistad</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/caja4.jpg" alt="Caja 4">
+      <p>Caja de Aniversario</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/caja5.jpg" alt="Caja 5">
+      <p>Caja Sorpresa Infantil</p>
+    </div>
+  </div>
+
+  <a class="boton-volver" href="index.html">⬅ Volver al Catálogo</a>
+
+  <footer>
+    © 2025 PezGlobo. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
