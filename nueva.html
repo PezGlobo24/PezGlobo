@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PezGlobo - Catálogo</title>
+
+  <!-- Fuente divertida tipo globos -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #222;
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header img {
+      width: 180px;
+      height: auto;
+      display: block;
+      margin: 0 auto 1rem auto;
+    }
+
+    /* MENÚ */
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0077b6;
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.2rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00b4d8;
+      transform: scale(1.05);
+    }
+
+    /* FRASE */
+    .frase {
+      text-align: center;
+      font-size: 1.3rem;
+      margin-bottom: 3rem;
+      color: #333;
+    }
+
+    /* TÍTULO CATÁLOGO */
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: #0077b6;
+      margin-bottom: 2rem;
+      font-family: 'Fredoka One', cursive;
+    }
+
+    /* GALERÍA */
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 0 2rem;
+      max-width: 1200px;
+      margin: 0 auto 3rem auto;
+    }
+
+    .galeria-item {
+      text-align: center;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      object-fit: cover;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.03);
+    }
+
+    .galeria p {
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: #555;
+    }
+
+    /* BOTÓN WHATSAPP */
+    .boton-mensaje {
+      display: block;
+      width: fit-content;
+      margin: 2rem auto 4rem auto;
+      background-color: #00bfa6;
+      color: white;
+      text-decoration: none;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .boton-mensaje:hover {
+      background-color: #009e8a;
+      transform: scale(1.05);
+    }
+
+    /* SECCIONES */
+    section {
+      padding: 2rem 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    section h3 {
+      font-size: 1.8rem;
+      color: #0077b6;
+      font-family: 'Fredoka One', cursive;
+      margin-bottom: 1rem;
+    }
+
+    section p {
+      font-size: 1rem;
+      color: #444;
+    }
+
+    /* BOTONES REDES */
+    .redes {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .redes a {
+      display: inline-block;
+      text-decoration: none;
+      background: #0077b6;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .redes a:hover {
+      background: #00b4d8;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 2rem;
+      border-top: 1px solid #eee;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="C:\Users\Andrei\OneDrive\Imágenes\GLOBOS\LOGO.png" alt="Logo PezGlobo" width="300" height="250">
+
+    <nav>
+      <a href="index.html">GLOBOS PERSONALIZADOS</a>
+      <a href="TATUAJES.html">TATUAJES TEMPORALES</a>
+      <a href="CAJAS.html">CAJAS SORPRESA</a>
+    </nav>
+  </header>
+
+  <p class="frase">✨ La personalización es el toque mágico ✨</p>
+
+  <h2>Catálogo</h2>
+
+  <div class="galeria">
+    <div class="galeria-item">
+      <img src="imagenes/globo1.jpg" alt="Globo 1">
+      <p>Globo Burbuja Azul</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo2.jpg" alt="Globo 2">
+      <p>Globo Rosa con Confeti</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo3.jpg" alt="Globo 3">
+      <p>Globo Temático Harry Potter</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo4.jpg" alt="Globo 4">
+      <p>Globo con Luz LED</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo5.jpg" alt="Globo 5">
+      <p>Globo Cumpleaños Dorado</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo6.jpg" alt="Globo 6">
+      <p>Globo Unicornio</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo7.jpg" alt="Globo 7">
+      <p>Globo Amor y Corazones</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo8.jpg" alt="Globo 8">
+      <p>Globo Aniversario</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo9.jpg" alt="Globo 9">
+      <p>Globo de Graduación</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo10.jpg" alt="Globo 10">
+      <p>Globo con Mini Globos</p>
+    </div>
+    <div class="galeria-item">
+      <img src="imagenes/globo11.jpg" alt="Globo 11">
+      <p>Globo con Flores</p>
+    </div>
+  </div>
+
+  <div class="boton-contacto"
+style="text-align: center; margin: 40px 0;">
+<a 
+ href="https://www.facebook.com/messages/t/@PezGlobo" 
+target="_blank"
+class="btn"
+style="background-color: #0084ff;
+color: white; padding: 12px 24px;
+border-radius: 8px; text-decoration: none;
+font-weight: bold; transition: 0.3s;">
+    💬 Envíanos un mensaje
+</a>
+  </div>
+
+  <section id="nosotros">
+    <h3>Nosotros</h3>
+    <p>
+      En PezGlobo transformamos tus ideas en diseños únicos y mágicos. 
+      Creamos globos personalizados, tatuajes temporales y cajas sorpresa para celebrar cada momento especial con creatividad y amor. 🎈
+    </p>
+  </section>
+
+  <section id="contacto">
+    <h3>Contacto</h3>
+    <div class="redes">
+      <a href="https://www.facebook.com/profile.php?id=61567380153677" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/pez._globo?igsh=MXIzZXBlNHI4YWprcA==" target="_blank">Instagram</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 PezGlobo. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
